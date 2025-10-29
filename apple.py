@@ -1,1 +1,1 @@
-print("apples are delicious!")
+print("apples are super delicious!")
